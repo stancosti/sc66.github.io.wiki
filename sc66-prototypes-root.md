@@ -1,2 +1,0 @@
-## sc66 prototypes
-
