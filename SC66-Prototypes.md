@@ -1,1 +1,2 @@
-# sc66 prototypes root
+# Prototypes
+## [sWebSocket](/sWebSocket)
