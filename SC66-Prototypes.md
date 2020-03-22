@@ -1,2 +1,2 @@
 # Prototypes
-## [sWebSocket](/sWebSocket)
+## [sWebSocket](sWebSocket)
